@@ -1,0 +1,47 @@
+# Fossil Classification Project - Requirements
+# =============================================
+# Install with: pip install -r requirements.txt
+
+# TensorFlow with GPU support
+# For NVIDIA GPUs (RTX 3060/3070/etc.), this includes CUDA support
+tensorflow>=2.13.0
+
+# Scientific computing
+numpy>=1.24.0
+
+# Machine learning utilities
+scikit-learn>=1.3.0
+
+# Image processing (optional, for additional augmentation)
+Pillow>=10.0.0
+
+# Progress bars (optional, for nicer training output)
+tqdm>=4.65.0
+
+# Visualization (optional, for plotting training curves)
+matplotlib>=3.7.0
+
+# =============================================
+# INSTALLATION NOTES FOR NVIDIA GPU
+# =============================================
+#
+# 1. Install CUDA Toolkit 11.8 or 12.x from NVIDIA:
+#    https://developer.nvidia.com/cuda-downloads
+#
+# 2. Install cuDNN (matching your CUDA version):
+#    https://developer.nvidia.com/cudnn
+#
+# 3. Create a virtual environment (recommended):
+#    python -m venv fossil_env
+#    fossil_env\Scripts\activate  (Windows)
+#
+# 4. Install requirements:
+#    pip install -r requirements.txt
+#
+# 5. Verify GPU is detected:
+#    python -c "import tensorflow as tf; print(tf.config.list_physical_devices('GPU'))"
+#
+# If GPU is not detected, you may need to:
+# - Add CUDA bin directory to PATH
+# - Add cuDNN bin directory to PATH
+# - Restart your terminal/IDE
